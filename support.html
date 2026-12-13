@@ -52,6 +52,8 @@
   li::marker { color: var(--ink2); }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
+  summary { cursor: pointer; padding-block: 10px; font-weight: 600; }
+  details { overflow-wrap: anywhere; }
   .muted { color: var(--ink2); }
   @media (max-width: 480px) {
     main { padding-block: 32px 48px; }
@@ -73,20 +75,23 @@
   </header>
   <p class="updated">iPhone, iPad and Apple TV</p>
 
-  <p>Warp plays your IPTV playlists and the movies and shows on your own Jellyfin, Emby or Plex server. It doesn't include any channels or content.</p>
+  <p>Warp plays your IPTV playlists and the movies and shows on your own Jellyfin, Emby or Plex server. It also plays your videos from WebDAV and, on iPhone and iPad, Files and Photos. You supply your own channels and subscriptions.</p>
 
   <h2>Add a playlist</h2>
-  <p>Go to Settings › Live TV › Add Playlist, then choose M3U Playlist or Xtream Account. Your provider gives you the address, or the server, username and password. If your playlist doesn't name a TV guide, add the guide’s address in Settings › Live TV › Guides.</p>
-  <p>To try Warp first, tap Load Demo Streams on the Home tab.</p>
+  <p>Go to Settings › Playlists › Add Playlist, then choose M3U Playlist or Xtream Account. For M3U, enter the playlist address from your provider. For Xtream, enter the server address, username and password. If your provider gave you a separate TV guide address, add it in Settings › Playlists › Guides.</p>
+  <p>To try Warp without a playlist, choose Demo Streams on Home, then open Live. You can watch three short animations offline and browse a sample TV guide. The animations have no sound.</p>
 
-  <h2>Watch your media server</h2>
-  <p>Go to Settings › Accounts › Add Account, choose Jellyfin, Emby or Plex, and sign in. Enter the server's address the way you would in a browser, for example http://192.168.1.20:8096.</p>
+  <h2>Connect to your media server</h2>
+  <p>Go to Settings › Accounts › Add Account, choose Jellyfin, Emby or Plex, and sign in. Enter the server's address the way you would in a browser, for example https://media.example.com. Use HTTPS whenever possible. HTTP exposes your sign-in and media to anyone who can read the connection.</p>
+
+  <h2>Watch offline</h2>
+  <p>On iPhone and iPad, select Download on a Jellyfin movie or Download Episodes on a series. If you don’t see a download option, ask your server administrator whether you can download that title. Finished downloads appear on Home.</p>
 
   <h2>A channel won't play</h2>
-  <p>Check that the channel plays in your provider's own app or on another device. If it does, email us the playlist type and what you see on screen, and we'll take a look.</p>
+  <p>Check that the channel plays in your provider's own app or on another device. If it does, email me the playlist type and what you see on screen. Please leave out your password and playlist address.</p>
 
   <h2>Warp Pro</h2>
-  <p>Watching is always free. Warp Pro adds more playlists, custom channel groups, Multiview on Apple TV, and seasonal themes and app icons. If you bought Warp Pro on another device, open Warp Pro in Settings and tap Restore Purchases.</p>
+  <p>Watching is always free. Warp Pro adds more playlists and media servers, custom channel groups, Multiview, and seasonal themes and app icons. If you bought Warp Pro on another device, open Warp Pro in Settings and tap Restore Purchases.</p>
   <p>To cancel a subscription, open the Settings app, tap your name, then tap Subscriptions.</p>
 
   <h2>Privacy</h2>
@@ -94,6 +99,79 @@
 
   <h2>Contact</h2>
   <p>Email <a href="mailto:uti0mnia@gmail.com">uti0mnia@gmail.com</a>.</p>
+
+  <h2 id="credits">Screenshot credits</h2>
+  <p>Warp’s example libraries and TV guide use artwork from Wikimedia Commons. The screenshots may show cropped or resized images and still frames. The links below credit the original works and their licenses. The three offline demos were created for Warp.</p>
+  <details>
+    <summary>CC BY 2.0 (9)</summary>
+    <p><a href="https://creativecommons.org/licenses/by/2.0/">Read the CC BY 2.0 license</a></p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Motorsport_race_track_Circuit_Zandvoort_Formula_one_(40889997713).jpg">Circuit Zandvoort</a> · dronepicr</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_tennis_courts_in_Cologne%2C_Germany_(51226671348).jpg">Tennis courts in Cologne</a> · dronepicr</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Goddard_TV_Control_Room.jpg">Goddard TV Control Room</a> · NASA Hubble</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Old_Town_at_dusk_(9159202954).jpg">Kraków Old Town</a> · Jorge Láscar from Australia</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Norway_-_Fjord_(37761819846).jpg">Norway fjord</a> · Thatcher Clay</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Satellite_dish_jungle_in_Yangon_(5090274060).jpg">Satellite dishes in Yangon</a> · McKay Savage from London, UK</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Smoking_Time_Jazz_Club_FQF_2012_1.jpg">Smoking Time Jazz Club</a> · dsb nola</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Spice_Market%2C_Marakech_(2242330687).jpg">Spice market in Marrakech</a> · Michael Day</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Television_Studio_Control_Room_-_39071734671.jpg">Television Studio Control Room</a> · NASA Hubble</li>
+    </ul>
+  </details>
+  <details>
+    <summary>CC BY 2.5 (1)</summary>
+    <p><a href="https://creativecommons.org/licenses/by/2.5/">Read the CC BY 2.5 license</a></p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006).webm">Elephants Dream</a> · (c) copyright 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org</li>
+    </ul>
+  </details>
+  <details>
+    <summary>CC BY 3.0 (12)</summary>
+    <p><a href="https://creativecommons.org/licenses/by/3.0/">Read the CC BY 3.0 license</a></p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Big.Buck.Bunny.-.Bunny.with.Bow.png">Big Buck Bunny bow still</a> · (c) copyright Blender Foundation | www.bigbuckbunny.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Big.Buck.Bunny.-.Landscape.png">Big Buck Bunny landscape</a> · (c) copyright Blender Foundation | www.bigbuckbunny.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm">Big Buck Bunny</a> · (c) copyright Blender Foundation | www.bigbuckbunny.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Big_buck_bunny_poster_big.jpg">Big Buck Bunny poster</a> · (c) copyright Blender Foundation | www.bigbuckbunny.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Caminandes-_Llama_Drama_-_Short_Movie.ogv">Caminandes · Llama Drama</a> · Pablo Vazquez, Beorn Leonard, Francesco Siddi; music and sound: Jan Morgenstern</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm">Caminandes 3 · Llamigos</a> · Blender: Caminandes 3: Llamigos</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Durian_-_Sintel-wallpaper-dragon.jpg">Sintel dragon wallpaper</a> · David REVOY</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu_(172664513).jpeg">Machu Picchu</a> · Yoann Supertramp</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm">Sintel</a> · © copyright Blender Foundation | www.sintel.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sintel_poster.jpg">Sintel poster</a> · © copyright Blender Foundation – durian.blender.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tears_of_Steel_1080p.webm">Tears of Steel</a> · (CC) Blender Foundation | mango.blender.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tos-poster.png">Tears of Steel poster</a> · (CC) Blender Foundation | Project Mango</li>
+    </ul>
+  </details>
+  <details>
+    <summary>CC BY 4.0 (17)</summary>
+    <p><a href="https://creativecommons.org/licenses/by/4.0/">Read the CC BY 4.0 license</a></p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Poljud_Stadium_in_2024.jpg">Poljud Stadium</a> · Quintin Soloviev</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Blender_Foundation_-_Caminandes_-_Episode_3_-_Llamigos_-_Riding_mine_cart_with_Koro_and_Oti_while_carrying_a_red_grape.png">Caminandes 3 mine cart still</a> · Blender Foundation, caminandes.com</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:California_Memorial_Stadium_aerial_view.jpg">California Memorial Stadium</a> · Quintin Soloviev</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Charge-movie_poster.jpg">Charge poster</a> · Blender Studio</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm">Charge</a> · Blender Studio</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm">Coffee Run</a> · Blender Foundation</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:CosmosLaundromatPoster.jpg">Cosmos Laundromat poster</a> · CC-BY 2015, Blender Foundation, cloud.blender.org</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Grilled_steak_served_with_orange_slices_and_sauce_on_wooden_board_-_Flickr_-_nenadstojkovicart.jpg">Grilled steak</a> · Nenad Stojkovic</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Knockengorroch_main_stage_2023.jpeg">Knockengorroch main stage</a> · Sara Thomas / Cc-by-4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Monaco-Trossi_Grand_Prix_1935_MAUTO_n01.jpg">Monaco-Trossi Grand Prix</a> · Marie-Lan Taÿ Pamart</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Night_view_of_Manhattan_from_Brooklyn_Heights_Promenade%2C_20231006_2015_2373.jpg">Manhattan at night</a> · Jakub Hałun</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm">Spring</a> · © Blender Foundation | cloud.blender.org/spring</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sprite_Fright-movie_poster.jpg">Sprite Fright poster</a> · Blender Studio</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Open_Movie_by_Blender_Studio.webm">Sprite Fright</a> · Blender Studio</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg">U.S. Capitol dome</a> · peakfocus.agency</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Venice_view%2C_Grand_Canal%2C_Venice%2C_Italy.jpg">Grand Canal in Venice</a> · © Vyacheslav Argenberg / http://www.vascoplanet.com/</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:WING_IT%21_-_Blender_Open_Movie-full_movie.webm">Wing It!</a> · Blender Studio</li>
+    </ul>
+  </details>
+  <details>
+    <summary>CC BY-SA 3.0 (1)</summary>
+    <p><a href="https://creativecommons.org/licenses/by-sa/3.0/">Read the CC BY-SA 3.0 license</a></p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm">Caminandes · Gran Dillama</a> · (CC) caminandes.com</li>
+    </ul>
+  </details>
 </main>
 </body>
 </html>
